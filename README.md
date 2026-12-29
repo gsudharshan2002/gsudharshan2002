@@ -73,11 +73,13 @@ Technologies I have worked with or studied:
 ---
 
 ## GitHub Stats
+<p align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gsudharshan2002&theme=tokyonight" alt="GitHub Stats" /> <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=gsudharshan2002&theme=tokyonight" alt="Top Languages by Repo" /></p>
+
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=gsudharshan2002&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.cyclic.app/graph?username=gsudharshan2002&theme=react-dark" alt="GitHub Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=gsudharshan2002&theme=react-dark" alt="GitHub Activity Graph" />
 </p>
